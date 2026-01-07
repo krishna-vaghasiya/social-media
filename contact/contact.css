@@ -1,0 +1,140 @@
+.contact {
+    padding: 3% 0px 3% 0px;
+    text-align: center;
+    font-size: 51px;
+    font-weight: 600;
+    color: #717b91;
+}
+
+@media screen and (max-width: 380px) {
+    .contact h1 {
+        font-size: 60px;
+        padding: 33% 0px 1% 0px;
+    }
+
+    .gmap_canvas {
+        width: 100% !important;
+    }
+
+    .current h1 {
+        font-size: 35px;
+    }
+
+    .comfortable {
+        font-size: 29px !important;
+    }
+
+    .schedule {
+        margin-left: 23% !important;
+    }
+
+    .infosection {
+        padding: 9% 0px;
+    }
+}
+
+
+@media screen and (max-width: 480px) {
+    .backgroundimage .video {
+        width: 100%;
+        padding-top: 18px;
+    }
+
+    .app_heading h1 {
+        font-size: 41px;
+    }
+
+    .current h1 {
+        font-size: 35px;
+    }
+
+    .comfortable {
+        font-size: 29px !important;
+    }
+
+    .schedule {
+        margin-left: 23% !important;
+    }
+
+    .infosection {
+        padding: 9% 0px;
+    }
+}
+
+.formlabel {
+    border-radius: 5px;
+    background-color: #f2f2f2;
+    padding: 20px;
+}
+
+input[type=text],
+select {
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+input[type=submit] {
+    width: 100%;
+    background-color: #4CAF50;
+    color: white;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+input[type=submit]:hover {
+    background-color: #45a049;
+}
+
+.contentbackground {
+    padding: 150px 0px 60px 0px;
+}
+
+.background {
+    background-color: #e4e4e4;
+    padding: 10% 0px;
+}
+
+.moreinfor {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 19px;
+}
+
+.comfortable {
+    font-size: 30px;
+}
+
+.schedule {
+    margin-left: 16%;
+}
+
+.pick {
+    color: #717b91 !important;
+}
+
+.skype {
+    display: flex;
+    align-items: center;
+    gap: 2%;
+    margin: 4% 0px;
+}
+
+.info {
+    font-size: 50px;
+    margin: 3% 0px;
+}
+
+.space {
+    margin-bottom: 0px;
+    margin-top: -3%;
+    color: #828282;
+}
